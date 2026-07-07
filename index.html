@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Nutrition Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <h1> Food Nutrition Checker</h1>
+    <p class="tagline">Group 7 — Tushar · Pulkit · Nikhil</p>
+  </header>
+
+  <main>
+   
+    <section class="search-section">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search a food, e.g. Parle-G, Lay's, Banana..."
+        autocomplete="off"
+      />
+      <div class="category-filters" id="categoryFilters">
+    
+      </div>
+    </section>
+
+  
+    <section id="cardGrid" class="card-grid">
+    
+    </section>
+
+    <p id="noResults" class="no-results hidden">No food matches your search.</p>
+  </main>
+
+
+  <div id="detailOverlay" class="detail-overlay hidden">
+    <div class="detail-panel">
+      <button id="closeDetail" class="close-btn" aria-label="Close">✕</button>
+      <div id="detailContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

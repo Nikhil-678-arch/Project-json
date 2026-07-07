@@ -1,0 +1,314 @@
+[
+  {
+    "id": "f01",
+    "name": "Sunfeast Dark Fantasy",
+    "brand": "Sunfeast",
+    "category": "Biscuits",
+  
+    "servingSize": "100g",
+    "calories": 480,
+    "protein": 6.5,
+    "fat": 22,
+    "carbs": 65,
+    "vitamins": ["Iron", "Vitamin B1"]
+  },
+  {
+    "id": "f02",
+    "name": "Parle-G",
+    "brand": "Parle",
+    "category": "Biscuits",
+  
+    "servingSize": "100g",
+    "calories": 462,
+    "protein": 7.1,
+    "fat": 15,
+    "carbs": 74,
+    "vitamins": ["Vitamin B2"]
+  },
+  {
+    "id": "f03",
+    "name": "Marie Gold",
+    "brand": "Britannia",
+    "category": "Biscuits",
+  
+    "servingSize": "100g",
+    "calories": 440,
+    "protein": 7.0,
+    "fat": 12,
+    "carbs": 76,
+    "vitamins": ["Vitamin B1", "Vitamin B2"]
+  },
+  {
+    "id": "f04",
+    "name": "Digestive High Fibre",
+    "brand": "McVitie's",
+    "category": "Biscuits",
+  
+    "servingSize": "100g",
+    "calories": 469,
+    "protein": 7.5,
+    "fat": 20,
+    "carbs": 62,
+    "vitamins": ["Vitamin E", "Fiber"]
+  },
+  {
+    "id": "f05",
+    "name": "Lay's Classic Salted",
+    "brand": "Lay's",
+    "category": "Chips",
+   
+    "servingSize": "100g",
+    "calories": 536,
+    "protein": 6.0,
+    "fat": 34,
+    "carbs": 53,
+    "vitamins": ["Vitamin C"]
+  },
+  {
+    "id": "f06",
+    "name": "Kurkure Masala Munch",
+    "brand": "Kurkure",
+    "category": "Chips",
+   
+    "servingSize": "100g",
+    "calories": 508,
+    "protein": 5.8,
+    "fat": 29,
+    "carbs": 58,
+    "vitamins": ["Vitamin B3"]
+  },
+  {
+    "id": "f07",
+    "name": "Bingo Mad Angles",
+    "brand": "Bingo",
+    "category": "Chips",
+   
+    "servingSize": "100g",
+    "calories": 520,
+    "protein": 6.2,
+    "fat": 30,
+    "carbs": 55,
+    "vitamins": ["Vitamin C"]
+  },
+  {
+    "id": "f08",
+    "name": "Roasted Makhana",
+    "brand": "Generic",
+    "category": "Chips",
+   
+    "servingSize": "100g",
+    "calories": 347,
+    "protein": 9.7,
+    "fat": 0.5,
+    "carbs": 76,
+    "vitamins": ["Magnesium", "Potassium"]
+  },
+  {
+    "id": "f09",
+    "name": "Dairy Milk Silk",
+    "brand": "Cadbury",
+    "category": "Chocolates",
+    
+    "servingSize": "100g",
+    "calories": 534,
+    "protein": 7.0,
+    "fat": 31,
+    "carbs": 58,
+    "vitamins": ["Calcium"]
+  },
+  {
+    "id": "f10",
+    "name": "KitKat",
+    "brand": "Nestle",
+    "category": "Chocolates",
+  
+    "servingSize": "100g",
+    "calories": 518,
+    "protein": 6.3,
+    "fat": 27,
+    "carbs": 64,
+    "vitamins": ["Calcium"]
+  },
+  {
+    "id": "f11",
+    "name": "Dark Chocolate 70%",
+    "brand": "Generic",
+    "category": "Chocolates",
+  
+    "servingSize": "100g",
+    "calories": 598,
+    "protein": 7.8,
+    "fat": 43,
+    "carbs": 45,
+    "vitamins": ["Iron", "Magnesium"]
+  },
+  {
+    "id": "f12",
+    "name": "Thums Up",
+    "brand": "Coca-Cola",
+    "category": "Beverages",
+  
+    "servingSize": "300ml",
+    "calories": 129,
+    "protein": 0,
+    "fat": 0,
+    "carbs": 33,
+    "vitamins": []
+  },
+  {
+    "id": "f13",
+    "name": "Real Fruit Juice - Mixed Fruit",
+    "brand": "Real",
+    "category": "Beverages",
+   
+    "servingSize": "200ml",
+    "calories": 96,
+    "protein": 0.4,
+    "fat": 0.1,
+    "carbs": 23,
+    "vitamins": ["Vitamin C"]
+  },
+  {
+    "id": "f14",
+    "name": "Coconut Water",
+    "brand": "Generic",
+    "category": "Beverages",
+  
+    "servingSize": "200ml",
+    "calories": 38,
+    "protein": 0.5,
+    "fat": 0.1,
+    "carbs": 8,
+    "vitamins": ["Vitamin C", "Potassium"]
+  },
+  {
+    "id": "f15",
+    "name": "Amul Masti Dahi",
+    "brand": "Amul",
+    "category": "Dairy",
+
+    "servingSize": "100g",
+    "calories": 60,
+    "protein": 3.5,
+    "fat": 3.0,
+    "carbs": 4.5,
+    "vitamins": ["Calcium", "Vitamin B12"]
+  },
+  {
+    "id": "f16",
+    "name": "Amul Butter",
+    "brand": "Amul",
+    "category": "Dairy",
+  
+    "servingSize": "100g",
+    "calories": 745,
+    "protein": 0.5,
+    "fat": 82,
+    "carbs": 0.1,
+    "vitamins": ["Vitamin A", "Vitamin D"]
+  },
+  {
+    "id": "f17",
+    "name": "Low-fat Paneer",
+    "brand": "Generic",
+    "category": "Dairy",
+
+    "servingSize": "100g",
+    "calories": 265,
+    "protein": 18,
+    "fat": 20,
+    "carbs": 3.4,
+    "vitamins": ["Calcium", "Vitamin B12"]
+  },
+  {
+    "id": "f18",
+    "name": "Maggi 2-Minute Noodles",
+    "brand": "Maggi",
+    "category": "Instant Food",
+    
+    "servingSize": "100g",
+    "calories": 402,
+    "protein": 8.5,
+    "fat": 14,
+    "carbs": 60,
+    "vitamins": ["Vitamin B1", "Vitamin B2"]
+  },
+  {
+    "id": "f19",
+    "name": "Yippee Noodles",
+    "brand": "Sunfeast",
+    "category": "Instant Food",
+   
+    "servingSize": "100g",
+    "calories": 395,
+    "protein": 8.0,
+    "fat": 13,
+    "carbs": 61,
+    "vitamins": ["Vitamin B1"]
+  },
+  {
+    "id": "f20",
+    "name": "Instant Oats",
+    "brand": "Quaker",
+    "category": "Instant Food",
+  
+    "servingSize": "100g",
+    "calories": 389,
+    "protein": 13.2,
+    "fat": 6.5,
+    "carbs": 66,
+    "vitamins": ["Iron", "Fiber"]
+  },
+  {
+    "id": "f21",
+    "name": "Banana",
+    "brand": "Generic",
+    "category": "Fruits",
+   
+    "servingSize": "100g",
+    "calories": 89,
+    "protein": 1.1,
+    "fat": 0.3,
+    "carbs": 23,
+    "vitamins": ["Vitamin C", "Vitamin B6", "Potassium"]
+  },
+  {
+    "id": "f22",
+    "name": "Apple",
+    "brand": "Generic",
+    "category": "Fruits",
+    
+    "servingSize": "100g",
+    "calories": 52,
+    "protein": 0.3,
+    "fat": 0.2,
+    "carbs": 14,
+    "vitamins": ["Vitamin C", "Fiber"]
+  },
+  {
+    "id": "f23",
+    "name": "Roasted Almonds",
+    "brand": "Generic",
+    "category": "Nuts",
+
+    "servingSize": "100g",
+    "calories": 579,
+    "protein": 21,
+    "fat": 50,
+    "carbs": 22,
+    "vitamins": ["Vitamin E", "Magnesium"]
+  },
+  {
+    "id": "f24",
+    "name": "Cashew Nuts",
+    "brand": "Generic",
+    "category": "Nuts",
+   
+    "servingSize": "100g",
+    "calories": 553,
+    "protein": 18,
+    "fat": 44,
+    "carbs": 30,
+    "vitamins": ["Magnesium", "Zinc"]
+  }
+]
